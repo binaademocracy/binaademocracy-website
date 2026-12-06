@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-l="ar" class="live">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منظمة بناء للديمقراطية والتنمية | BINAA</title>
+<meta name="description" content="منظمة بناء للديمقراطية والتنمية (BDDO) منظمة سودانية غير حكومية وغير ربحية يقودها الشباب، تعمل من أجل التحول الديمقراطي والسلام والمصالحة والتنمية. Binaa for Democracy and Development, a youth-led Sudanese organization for democracy, peace and development.">
+<link rel="icon" type="image/png" href="mark.png">
+<meta property="og:title" content="منظمة بناء للديمقراطية والتنمية | BINAA">
+<meta property="og:description" content="شباب يبنون السلام والديمقراطية والتنمية في السودان. Youth building peace, democracy and development in Sudan.">
+<meta property="og:image" content="https://binaademocracy.org/img/kassab-2025-3.jpg">
+<meta property="og:url" content="https://binaademocracy.org/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, warm and dignified: BDDO's own brand, a civil-society organisation in North Darfur
+   IDEA the judiya circle under an acacia, lit by the orange of the BINAA logo
+   PICTURE rotating real field photos from BDDO activities, captioned, opening the activity
+   COLOUR white ground, brand orange #F16325 dominant, amber #F5891C support, warm charcoal ink
+   TYPE Open Sans (as in the logo) + Noto Sans Arabic, bold 700-800 headings
+   LAYOUT laptop: logo bar, title beside a large scene; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17120f);--ink:light-dark(#2a211c,#f4ede8);--mute:light-dark(#6a5d54,#b9aca3);--ind:light-dark(#c2461a,#ff9a5c);--indf:light-dark(#f16325,#c94e19);--sand:light-dark(#f5891c,#f5891c);--sandp:light-dark(#fff2e8,#261b14);--clay:light-dark(#f16325,#f16325);--line:light-dark(#f0e2d8,#3a2c23);--dark:light-dark(#2a211c,#0f0b09)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Open Sans","Noto Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html[data-l=ar] .en,html[data-l=en] .ar{display:none!important}
+h1,h2,h3{line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--ind)}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:inherit;font-weight:500;text-decoration:none;border:2px solid var(--ind);color:var(--ind);background:transparent;cursor:pointer}
+.btn.solid{background:var(--clay);border-color:var(--clay);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.slot{border:2px dashed color-mix(in srgb,var(--mute) 45%,transparent);border-radius:14px;padding:18px;color:var(--mute);font-size:14px}
+.slot b{display:block;color:var(--ink);font-weight:500;font-size:15px;margin-bottom:4px}
+[hidden]{display:none!important}
+html.live .slot,html.live .draft{display:none!important}
+.soon{padding:18px 20px;border-radius:14px;background:var(--sandp);color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(2vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:18px;line-height:1.1}
+.logo small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.logo img{height:52px;width:auto;display:block}
+html[data-l=ar] .logo img.full{display:none}html[data-l=en] .logo img.mk,html[data-l=en] .logo .nm{display:none}
+.logo .nm{color:var(--indf);font-weight:800;font-size:19px}.logo .nm small{color:var(--mute);font-weight:500}
+nav.main{display:flex;gap:2px;flex-wrap:wrap;margin-inline-start:auto}
+nav.main a{padding:8px 11px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;white-space:nowrap}
+nav.main a:hover{background:var(--sandp)}
+nav.main a[aria-current=page]{background:var(--indf);color:#fff}
+.lang{min-height:40px;padding:0 14px;font-size:14px}
+.menu{display:none}
+@media(max-width:600px){.top .wrap{gap:8px}.logo img{height:42px}.logo .nm{font-size:16px}.logo .nm small{font-size:12px}.lang{padding:0 10px}.menu{padding:0 14px}}
+@media(max-width:1200px){.menu{display:inline-flex;margin-inline-start:auto}nav.main{display:none;width:100%;margin:0}nav.main.open{display:flex}nav.main a{flex:1 1 44%}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home">
+      <img class="full" src="logo.png" alt="BINAA for Democracy and Development">
+      <img class="mk" src="mark.png" alt="">
+      <span class="nm">منظمة بناء<small>للديمقراطية والتنمية</small></span>
+    </a>
+    <button class="btn menu" id="menuBtn" aria-expanded="false"><span class="ar">القائمة</span><span class="en">Menu</span></button>
+    <nav class="main" id="nav">
+      <a href="#home"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="#about"><span class="ar">من نحن</span><span class="en">About us</span></a>
+      <a href="#focus"><span class="ar">مجالات العمل</span><span class="en">Focus areas</span></a>
+      <a href="#programmes"><span class="ar">البرامج والأنشطة</span><span class="en">Programmes</span></a>
+      <a href="#response"><span class="ar">وحدة الاستجابة</span><span class="en">Response Unit</span></a>
+      <a href="#areas"><span class="ar">أين نعمل</span><span class="en">Where we work</span></a>
+      <a href="#partners"><span class="ar">الشركاء</span><span class="en">Partners</span></a>
+      <a href="#contact"><span class="ar">تواصل معنا</span><span class="en">Contact</span></a>
+      <a class="nd" href="#donate"><span class="ar">تبرّع</span><span class="en">Donate</span></a>
+    </nav>
+    <a class="btn donate" href="#donate"><span class="ar">تبرّع</span><span class="en">Donate</span></a>
+    <button class="btn lang" id="langBtn"><span class="ar">English</span><span class="en">العربية</span></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME ============ -->
+<style>
+.hero{background:var(--sandp);color:var(--ink);padding-bottom:0}
+.hero h1{color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero p{color:var(--mute);font-size:17px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 clamp(32px,5vw,64px)}
+.hero .btn{border-color:var(--indf);color:var(--ind)}
+.hero .btn.solid{border-color:var(--indf);background:var(--indf);color:#fff}
+.scene{position:relative;width:100%;aspect-ratio:6/4.4}
+.scene{margin:0;border-radius:18px 18px 0 0;overflow:hidden;background:#2a211c}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.scene img.on{opacity:1}
+.scene figcaption{position:absolute;inset-inline:0;bottom:0;padding:36px 18px 14px;background:linear-gradient(transparent,#000b);color:#fff;font-size:14px;font-weight:600;line-height:1.4}
+.quote{background:linear-gradient(90deg,#f16325,#f5891c);color:#fff}
+.quote p{font-size:clamp(20px,2.3vw,26px);font-weight:700;line-height:1.5;margin:0;max-width:52ch}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fa{padding:20px;border-radius:14px;background:var(--sandp);text-decoration:none;color:var(--ink);display:block}
+.fa:hover{outline:2px solid var(--sand)}
+.fa .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--indf);color:#fff;font-weight:600;margin-bottom:10px}
+.fa p{margin:0;color:var(--mute);font-size:15px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.head h2{margin:0}
+@media(min-width:821px){.hero .wrap{align-items:stretch}.scene{aspect-ratio:auto;min-height:420px;align-self:stretch}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .btns{margin-bottom:8px}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="p-home">
+  <div class="band hero">
+    <div class="wrap">
+      <div>
+        <h1><span class="ar">شباب يبنون السلام والديمقراطية والتنمية في السودان.</span><span class="en">Youth building peace, democracy and development in Sudan.</span></h1>
+        <p class="ar">منظمة بناء للديمقراطية والتنمية (BDDO) منظمة سودانية غير حكومية وغير ربحية يقودها الشباب. نعمل مع الشباب والنساء والمجتمعات القاعدية من أجل التحول الديمقراطي والسلام والمصالحة والتنمية، عبر بناء القدرات والتربية المدنية والحوار المجتمعي، من شمال دارفور وكمبالا. ومنذ الحرب نقدم العون العاجل للمتأثرين عبر وحدة الاستجابة السريعة.</p>
+        <p class="en">Binaa for Democracy and Development (BDDO) is a youth-led, non-governmental, not-for-profit Sudanese organization. We work with youth, women and grassroots communities for democratic transformation, peace, reconciliation and development, through capacity building, civic education and community dialogue, from North Darfur and Kampala. Since the war, our Rapid Response Unit has brought urgent help to affected communities.</p>
+        <div class="btns">
+          <a class="btn solid" href="#about"><span class="ar">تعرّف على المنظمة</span><span class="en">About BDDO</span></a>
+          <a class="btn" href="#programmes"><span class="ar">برامجنا وأنشطتنا</span><span class="en">Our programmes and activities</span></a>
+          <a class="btn" href="#donate"><span class="ar">تبرّع</span><span class="en">Donate</span></a>
+        </div>
+      </div>
+      <figure class="scene" id="heroPics"><figcaption id="heroCap"></figcaption></figure>
+    </div>
+  </div>
+  <div class="band quote"><div class="wrap">
+    <p class="ar">نعمل من أجل سودان تسوده الديمقراطية والسلام والعدالة للجميع، عبر الحوار والمصالحة والمشاركة الفاعلة للشباب والنساء.</p>
+    <p class="en">We work for a Sudan of democracy, peace and justice for all, through dialogue, reconciliation and the active participation of youth and women.</p>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><h2><span class="ar">مجالات عملنا</span><span class="en">Our focus areas</span></h2><a href="#focus"><span class="ar">كل المجالات</span><span class="en">All focus areas</span></a></div>
+    <div class="grid3" id="faHome"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><h2><span class="ar">أحدث أنشطتنا</span><span class="en">Latest activities</span></h2><a href="#programmes"><span class="ar">كل البرامج والأنشطة</span><span class="en">All programmes and activities</span></a></div>
+    <div class="cards" id="latest"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><h2><span class="ar">وحدة الطوارئ والاستجابة السريعة</span><span class="en">Emergency and Rapid Response Unit</span></h2><a href="#response"><span class="ar">عن الوحدة وأنشطتها</span><span class="en">About the unit</span></a></div>
+    <p class="ar" style="margin-top:-6px">ذراعنا الإنساني في شمال دارفور: سلال غذائية وحقائب كرامة وحماية للنازحين والمجتمعات المستضيفة.</p><p class="en" style="margin-top:-6px">Our humanitarian arm in North Darfur: food baskets, dignity kits and protection for displaced and host communities.</p>
+    <div class="cards" id="ruHome"></div>
+  </div></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.ptitle{background:linear-gradient(90deg,#f16325,#f5891c);color:#fff}
+.ptitle h1{margin:0}
+.ptitle p{color:#fff;margin:10px 0 0;font-size:17px;font-weight:500}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.vm{display:grid;gap:14px}
+.vm div{padding:22px;border-radius:14px;background:var(--sandp);border-inline-start:6px solid var(--indf)}
+.vm h3{margin-bottom:6px}
+.vm p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px;padding:0;margin:0;list-style:none;counter-reset:g}
+.goals li{counter-increment:g;padding:18px 20px;border-radius:14px;border:1px solid var(--line);display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.goals li::before{content:counter(g);flex:none;width:32px;height:32px;border-radius:50%;background:var(--indf);color:#fff;display:grid;place-items:center;font-weight:700}
+.struct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.struct>div{padding:20px;border-radius:14px;background:var(--sandp);border-top:5px solid var(--indf)}
+.struct b{display:block;font-size:18px;color:var(--ind);margin-bottom:6px}
+.struct p{margin:0;font-size:15px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="p-about" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">من نحن</span><span class="en">About us</span></h1></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <p class="ar">منظمة بناء للديمقراطية والتنمية منظمة غير حكومية وغير ربحية يقودها الشباب، تأسست لسد الفجوة الناتجة عن غياب الشباب عن خدمة مجتمعاتهم والمشاركة المدنية، بعد أن أبعدهم ضعف الفرص المؤسسية عن مسارات التحول الديمقراطي وبناء السلام والتنمية. وتعمل المنظمة على تحقيق تقدم فعلي في التحول الديمقراطي والسلام والتنمية، ومكافحة عدم المساواة بين الجنسين، وإعادة بناء المجتمعات القاعدية وتقويتها عبر بناء قدرات الأفراد والمؤسسات في العدالة والمصالحة والحكم الرشيد والديمقراطية والمشاركة المجتمعية.</p>
+      <p class="ar">بدأت المنظمة عملها في الفاشر والخرطوم ببناء قدرات المجموعات القاعدية والشباب، وبعد اندلاع الحرب في أبريل 2023 واصلت برامجها من كمبالا مع السودانيين في الداخل والمهجر، حضورياً وأونلاين، ثم عادت إلى الميدان في شمال دارفور بحوارات التماسك الاجتماعي. ولمواجهة الاحتياجات العاجلة التي فرضتها الحرب أنشأت <a href="#response">وحدة الطوارئ والاستجابة السريعة</a> ذراعاً إنسانياً لها.</p>
+      <p class="ar">تعمل المنظمة مع النازحين والمجتمعات المستضيفة والنساء والفتيات والشباب والأطفال والقيادات المجتمعية، وتؤكد أن أفراد المجتمع شركاء في تحديد الاحتياجات واختيار المستفيدين وتقييم النتائج.</p>
+      <p class="en">Binaa for Democracy and Development is a youth-led, non-governmental, not-for-profit organization founded to bridge the gap left by young people's absence from community service and civic engagement, after a lack of institutional opportunities kept them out of democratic transformation, peacebuilding and development. BDDO works for real progress in democratic transformation, peace and development, against gender inequality, and to rebuild and strengthen grassroots communities by building individual and institutional capacity in justice, reconciliation, good governance, democracy and social participation.</p>
+      <p class="en">BDDO began in El Fasher and Khartoum by building the capacity of grassroots groups and youth. After the war began in April 2023 it continued its programmes from Kampala with Sudanese people at home and abroad, in person and online, and then returned to the field in North Darfur with social cohesion dialogues. To meet the urgent needs the war created, it set up the <a href="#response">Emergency and Rapid Response Unit</a> as its humanitarian arm.</p>
+      <p class="en">The organization works with internally displaced people, host communities, women and girls, youth, children and community leaders. It recognizes community members as partners in identifying needs, selecting beneficiaries and evaluating results.</p>
+      <h2 style="margin-top:28px"><span class="ar">نهجنا</span><span class="en">Our approach</span></h2>
+      <p class="ar">نربط الاستجابة للاحتياجات العاجلة بمعالجة أسباب التوتر والهشاشة، ونستند إلى المشاركة المجتمعية والحوار الآمن والشراكة وبناء القدرات والتوثيق والتعلم والمساءلة. وتُقدم المساعدة الإنسانية على أساس الحاجة وحدها، ولا تُشترط بالمشاركة في أنشطة بناء السلام أو التنمية.</p>
+      <p class="en">We connect responses to urgent needs with efforts to address the causes of tension and fragility. Our approach is grounded in community participation, safe dialogue, partnership, capacity building, documentation, learning and accountability. Humanitarian assistance is provided on the basis of need alone and is never conditional on participation in peacebuilding or development activities.</p>
+    </div>
+    <div class="vm">
+      <div><h3><span class="ar">الرؤية</span><span class="en">Vision</span></h3><p class="ar">مجتمع مدني قوي يقوم على التواصل بين المنظمات وبناء التحالفات الديمقراطية، دعماً للتعايش السلمي والمصالحة المجتمعية والتحول الديمقراطي.</p><p class="en">A strong civil society built on networking among organizations and democratic alliances, supporting peaceful coexistence, community reconciliation and democratic transformation.</p></div>
+      <div><h3><span class="ar">الرسالة</span><span class="en">Mission</span></h3><p class="ar">نسعى إلى بناء مجتمعات متصالحة ومتعايشة بسلام، من خلال العمل الفاعل مع الشباب والنساء والأطفال وسائر مكونات المجتمع لإعادة بناء ما دمرته الحرب والنزاعات في البنى المؤسسية والاجتماعية، وتمكين الشباب والنساء عبر بناء القدرات لتوسيع مشاركتهم الاجتماعية والمدنية والسياسية، ونشر الوعي بالتعايش السلمي والمساواة بين الجنسين وقيم السلام والديمقراطية والمصالحة واللاعنف وحقوق الإنسان.</p><p class="en">We seek to build reconciled, peacefully coexisting communities by working actively with youth, women, children and other community members to rebuild what war and conflict have destroyed in institutional and social structures; by empowering youth and women through capacity building to widen their social, civic and political participation; and by raising awareness of peaceful coexistence, gender equality, peace, democracy, reconciliation, nonviolence and human rights.</p></div>
+      <div><h3><span class="ar">الوضع القانوني</span><span class="en">Legal status</span></h3><p class="ar">مسجلة لدى مفوضية العون الإنساني – ولاية شمال دارفور (شهادة رقم 1227، 12 ديسمبر 2023)، ولدى أوغندا باسم BINAA Democracy &amp; Development Company Ltd، شركة محدودة بالضمان (21 فبراير 2024).</p><p class="en">Registered with the Humanitarian Aid Commission, North Darfur (certificate no. 1227, 12 December 2023), and in Uganda as BINAA Democracy &amp; Development Company Ltd, a company limited by guarantee (21 February 2024).</p></div>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2><span class="ar">أهدافنا</span><span class="en">Our goals</span></h2>
+    <ol class="goals">
+      <li><span class="ar">تعزيز السلام الاجتماعي ومسار التنمية في المناطق المتأثرة بالحرب.</span><span class="en">Strengthen social peace and development in war-affected areas.</span></li>
+      <li><span class="ar">المساهمة في بناء مجتمعات متسامحة خالية من العنصرية.</span><span class="en">Help build tolerant societies free from racism.</span></li>
+      <li><span class="ar">تعزيز القيم الديمقراطية والحكم الرشيد.</span><span class="en">Promote democratic values and good governance.</span></li>
+      <li><span class="ar">تعزيز التنمية الريفية والخدمات المجتمعية.</span><span class="en">Enhance rural development and community services.</span></li>
+      <li><span class="ar">نشر قيم المواطنة وحقوق الإنسان.</span><span class="en">Promote citizenship values and human rights.</span></li>
+      <li><span class="ar">المشاركة في بناء شبكات شبابية فاعلة تسد الفجوات الاجتماعية والنوعية.</span><span class="en">Help build effective youth networks that bridge gender and social gaps.</span></li>
+    </ol>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2><span class="ar">الهيكل التنظيمي</span><span class="en">Organizational structure</span></h2>
+    <div class="struct">
+      <div><b><span class="ar">الجمعية العمومية</span><span class="en">General Assembly</span></b><p><span class="ar">أعلى سلطة في المنظمة؛ تحدد التوجه العام وتعتمد القرارات الكبرى وتنتخب مجلس الإدارة.</span><span class="en">The highest authority: sets overall direction, approves major decisions and elects the Board.</span></p></div>
+      <div><b><span class="ar">مجلس الإدارة</span><span class="en">Board of Directors</span></b><p><span class="ar">الإشراف العام والحوكمة والرقابة على الفريق التنفيذي، وضمان التزام المنظمة برسالتها وقيمها وأهدافها الاستراتيجية.</span><span class="en">Overall supervision, governance and oversight of the executive team, keeping BDDO aligned with its mission, values and strategy.</span></p></div>
+      <div><b><span class="ar">المجلس الاستشاري</span><span class="en">Advisory Council</span></b><p><span class="ar">التوجيه الفني والتوصيات المتخصصة لدعم اتخاذ القرار والتطوير المؤسسي طويل المدى.</span><span class="en">Technical guidance and expert advice to strengthen decision-making and long-term development.</span></p></div>
+      <div><b><span class="ar">فريق الإدارة التنفيذية</span><span class="en">Executive Management Team</span></b><p><span class="ar">تنفيذ السياسات والاستراتيجيات وإدارة العمل اليومي والإشراف على الوحدات المتخصصة.</span><span class="en">Implements policies and strategy, runs daily operations and oversees the specialized units.</span></p></div>
+    </div>
+    <ul class="chips" style="margin-top:14px"><li><span class="ar">وحدة البحوث والتحليل الاستراتيجي</span><span class="en">Strategic Research &amp; Analysis Unit</span></li><li><span class="ar">وحدة الاتصال والشراكات</span><span class="en">Communications &amp; Partnerships Unit</span></li><li><span class="ar">وحدة اللوجستيات والمشتريات</span><span class="en">Logistics &amp; Procurement Unit</span></li><li><span class="ar">وحدة الاستجابة</span><span class="en">Response Unit</span></li></ul>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2><span class="ar">خطتنا الاستراتيجية 2025–2030</span><span class="en">Our strategic plan 2025–2030</span></h2>
+    <div class="struct">
+      <div><b><span class="ar">قصير المدى (2025–2026)</span><span class="en">Short term (2025–2026)</span></b><p><span class="ar">حوارات مجتمعية للتماسك بين القيادات الأهلية والشباب والنساء؛ تدريب وسطاء محليين ومجموعات إنذار مبكر؛ التربية المدنية والتوعية؛ حماية المجتمعات المتأثرة ودعمها نفسياً وإنسانياً؛ رصد وتوثيق الانتهاكات والعنف القائم على النوع.</span><span class="en">Community dialogues among traditional leaders, youth and women; training local mediators and early-warning groups; civic education and awareness; protection, psychosocial and humanitarian support; monitoring and documenting violations and gender-based violence.</span></p></div>
+      <div><b><span class="ar">متوسط المدى (2026–2028)</span><span class="en">Medium term (2026–2028)</span></b><p><span class="ar">توسيع برامج المصالحة وبناء الثقة ودعم ضحايا النزاع؛ تعزيز قدرات المجتمع المدني في القيادة وبناء السلام والحكم الرشيد؛ تأهيل البنى الاجتماعية الأساسية من مدارس ومراكز صحية ومساحات آمنة.</span><span class="en">Expanding reconciliation and trust-building with support for conflict victims; strengthening civil society in leadership, peacebuilding and good governance; rehabilitating schools, health centres and safe spaces.</span></p></div>
+      <div><b><span class="ar">طويل المدى (2028–2030)</span><span class="en">Long term (2028–2030)</span></b><p><span class="ar">تعزيز الديمقراطية والمشاركة المدنية والشفافية والمساءلة؛ مكافحة العنف القائم على النوع ودعم الناجيات؛ مشاريع تنمية مستدامة في التعليم والصحة والتمكين المجتمعي.</span><span class="en">Democracy, civic participation, transparency and accountability; combating gender-based violence and supporting survivors; sustainable development in education, health and community empowerment.</span></p></div>
+      <div><b><span class="ar">البناء على تجاربنا</span><span class="en">Building on our work</span></b><p><span class="ar">تحويل الحوارات المجتمعية إلى برنامج مصالحة وطني، وتطوير برنامج «مصاطب المعرفة» إلى أكاديمية مدنية شاملة، وورش اللاعنف والتغيير إلى منهج تدريبي على المستوى الوطني.</span><span class="en">Turning community dialogues into a national reconciliation programme, growing Masateb Al-Ma'arefa into a full civic academy, and Nonviolence &amp; Change workshops into a national training curriculum.</span></p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ FOCUS ============ -->
+<section class="page" id="p-focus" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">مجالات العمل</span><span class="en">Our focus areas</span></h1></div></div>
+  <div class="band"><div class="wrap"><div class="grid3" id="faAll"></div></div></div>
+</section>
+
+<!-- ============ PROGRAMMES ============ -->
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:22px}
+.stats div{background:#ffffff26;border-radius:12px;padding:12px 16px}
+.stats b{display:block;font-size:clamp(26px,3vw,34px);line-height:1.1}
+.stats span{font-size:14px}
+.filters{display:grid;gap:4px;margin-bottom:30px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--indf);border-color:var(--indf);color:#fff}
+.prog{margin-bottom:48px;scroll-margin-top:90px}
+.prog>h2{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.prog>h2::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--indf);flex:none}
+.prog>p{color:var(--mute);margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;text-align:start;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);color:var(--ink);font:inherit;padding:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0000001a}
+.card .im{position:relative;aspect-ratio:4/3;background:var(--sandp)}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .im .n{position:absolute;inset-inline-end:10px;bottom:10px;background:#000a;color:#fff;font-size:13px;border-radius:999px;padding:2px 10px}
+.card .bd{padding:16px 18px 18px;display:grid;gap:6px}
+.tag{justify-self:start;font-size:13px;font-weight:600;color:var(--ind);background:var(--sandp);border-radius:999px;padding:2px 10px}
+.card h3{margin:2px 0 0;font-size:18px}
+.meta{font-size:14px;color:var(--mute);display:grid;gap:2px}
+.fig{font-weight:700;color:var(--ind);font-size:15px}
+.fl-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+.fl-row>span{font-size:14px;color:var(--mute);min-width:5.5em}
+.phase{margin-bottom:52px}
+.phase>h2{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.phase>h2::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--indf);flex:none}
+.phase>p{color:var(--mute);margin-bottom:18px}
+.rows{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--line)}
+.rows li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px dotted var(--line)}
+.rows time{font-size:14px;color:var(--mute);font-weight:600}
+.rows h3{font-size:17px;margin:2px 0 4px}
+.rows p{margin:0 0 6px;font-size:15px}
+.chips2{display:flex;flex-wrap:wrap;gap:6px}
+.chips2 span{font-size:13px;border-radius:999px;padding:1px 10px;background:var(--sandp);color:var(--ink)}
+.chips2 .on{background:#e8f1ff;color:#1d4ed8}
+.chips2 .in{background:#e9f7ef;color:#1f7a45}
+@media(prefers-color-scheme:dark){.chips2 .on{background:#1e2a44;color:#9cc0ff}.chips2 .in{background:#163323;color:#8fe0b0}}
+.empty{color:var(--mute)}
+.log{margin-top:26px;border-top:2px solid var(--line);padding-top:18px}
+.log h3{font-size:17px;margin-bottom:10px}
+.log ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:0}
+.log li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;padding:9px 0;border-bottom:1px dotted var(--line)}
+.log time{font-size:14px;color:var(--mute);white-space:nowrap}
+.log .pj{display:block;font-size:13px;color:var(--ind);font-weight:600}
+dialog{border:0;border-radius:18px;padding:0;width:min(920px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000b}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#111}
+.gal img{flex:0 0 100%;min-width:0;width:100%;height:min(60vh,520px);object-fit:contain;scroll-snap-align:center}
+.dbar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.dbar button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:18px;cursor:pointer}
+.dbd{padding:18px 22px 24px;display:grid;gap:8px}
+.dbd h2{font-size:clamp(22px,2.6vw,28px);margin:0}
+@media(max-width:600px){.log li,.rows li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="page" id="p-programmes" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">البرامج والأنشطة</span><span class="en">Programmes and activities</span></h1><p><span class="ar">سجل أنشطتنا منذ 2021: في السودان، ثم في كمبالا ومع السودانيين في المهجر حضورياً وأونلاين، ثم في الميدان بشمال دارفور.</span><span class="en">Our record since 2021: in Sudan, then in Kampala and with the Sudanese diaspora in person and online, then in the field in North Darfur.</span></p>
+  <div class="stats"><div><b>3</b><span class="ar">مراحل: السودان، كمبالا والمهجر، شمال دارفور</span><span class="en">phases: Sudan, Kampala and diaspora, North Darfur</span></div><div><b>130</b><span class="ar">مشاركاً في حوارات التماسك الاجتماعي بكساب وكتم</span><span class="en">participants in social cohesion dialogues in Kassab and Kutum</span></div><div><b>150+</b><span class="ar">متدرباً في التربية المدنية واللاعنف</span><span class="en">trained in civic education and nonviolence</span></div><div><b>37</b><span class="ar">نشاطاً موثقاً منذ 2021</span><span class="en">documented activities since 2021</span></div></div></div></div>
+  <div class="band"><div class="wrap"><div class="filters" id="filters" role="group"></div><div id="progs"></div></div></div>
+<dialog id="dlg"><div class="dbar"><button id="dClose" aria-label="Close">✕</button><span><button id="dPrev" aria-label="Previous">‹</button> <button id="dNext" aria-label="Next">›</button></span></div><div class="gal" id="dGal"></div><div class="dbd" id="dBody"></div></dialog>
+</section>
+
+<!-- ============ RESPONSE UNIT ============ -->
+<section class="page" id="p-response" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">وحدة الطوارئ والاستجابة السريعة</span><span class="en">Emergency and Rapid Response Unit</span></h1><p><span class="ar">الذراع الإنساني الميداني لمنظمة بناء في شمال دارفور، أُطلقت في نوفمبر 2025 بعد أن فرضت الحرب احتياجات عاجلة على المجتمعات التي نعمل معها.</span><span class="en">BDDO's humanitarian field arm in North Darfur, launched in November 2025 as the war created urgent needs in the communities we work with.</span></p>
+  <div class="stats"><div><b>1,200+</b><span class="ar">مستفيد في محلية كورما</span><span class="en">people reached in Korma locality</span></div><div><b>250</b><span class="ar">أسرة تلقت سلالاً غذائية</span><span class="en">households received food baskets</span></div><div><b>200</b><span class="ar">امرأة وفتاة تلقين حقائب الكرامة</span><span class="en">women and girls received dignity kits</span></div></div></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h2><span class="ar">لماذا وحدة للاستجابة؟</span><span class="en">Why a response unit?</span></h2>
+      <p class="ar">رسالة بناء الأساسية هي التحول الديمقراطي والسلام والتنمية. لكن الحرب والنزوح من الفاشر وما حولها جعلا الغذاء والحماية والكرامة شرطاً لأي سلام. لذلك أنشأنا الوحدة لتقديم عون عاجل للنساء والفتيات والأطفال وكبار السن والأشخاص ذوي الإعاقة، من النازحين والمجتمعات المستضيفة، بالتنسيق مع غرف الطوارئ والشركاء المحليين.</p>
+      <p class="en">BDDO's core mandate is democratic transformation, peace and development. But war and displacement from El Fasher and its surroundings made food, protection and dignity a precondition for any peace. We set up the unit to bring urgent help to women, girls, children, older people and people with disabilities among displaced and host communities, in coordination with emergency response rooms and local partners.</p>
+      <h2 style="margin-top:24px"><span class="ar">مبادئ العمل</span><span class="en">How we work</span></h2>
+      <p class="ar">تُقدم المساعدة على أساس الحاجة وحدها، ولا تُشترط بالمشاركة في أي نشاط آخر. يشارك المجتمع في تحديد الاحتياجات واختيار المستفيدين، ونحفظ كرامة المستفيدين وخصوصيتهم في التوزيع والتوثيق.</p>
+      <p class="en">Assistance is based on need alone and never conditional on taking part in any other activity. Communities help identify needs and select beneficiaries, and we protect people's dignity and privacy during distributions and documentation.</p>
+    </div>
+    <div class="vm">
+      <div><h3><span class="ar">نطاق التغطية</span><span class="en">Coverage</span></h3><p class="ar">كورما (وتشمل وحدة كيلا العيون)، طويلة، كبكابية، المالحة، دار السلام، الطينة، كرنوي، أم برو.</p><p class="en">Korma (including Kila Al-Oyoun unit), Tawila, Kabkabiya, Al-Malha, Dar Al-Salam, Al-Tina, Karnoi, Um Baru.</p></div>
+      <div><h3><span class="ar">مجالات الاستجابة</span><span class="en">What we respond with</span></h3><p class="ar">السلال الغذائية، وحقائب الكرامة، والحماية ودعم النساء والفتيات.</p><p class="en">Food baskets, dignity kits, and protection and support for women and girls.</p></div>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2><span class="ar">أنشطة الوحدة</span><span class="en">The unit's activities</span></h2>
+    <div id="ruActs"></div>
+  </div></div>
+</section>
+
+<!-- ============ AREAS ============ -->
+<style>
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-bottom:36px}
+.pl{padding:20px;border-radius:14px;background:var(--sandp);border-top:5px solid var(--indf)}
+.pl b{display:block;font-size:20px;font-weight:700;color:var(--ind)}
+.pl span{color:var(--mute);font-size:14px}
+</style>
+<section class="page" id="p-areas" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">أين نعمل ومع من</span><span class="en">Where we work and whom we work with</span></h1></div></div>
+  <div class="band"><div class="wrap">
+    <h2><span class="ar">مناطق العمل في شمال دارفور</span><span class="en">Areas in North Darfur</span></h2>
+    <div class="places">
+      <div class="pl"><b><span class="ar">كورما</span><span class="en">Korma</span></b><span><span class="ar">محلية، تشمل وحدة كيلا العيون</span><span class="en">Locality, including Kila Al-Oyoun unit</span></span></div>
+      <div class="pl"><b><span class="ar">كتم</span><span class="en">Kutum</span></b><span><span class="ar">مدينة كتم</span><span class="en">Kutum town</span></span></div>
+      <div class="pl"><b><span class="ar">معسكر كساب</span><span class="en">Kassab camp</span></b><span><span class="ar">معسكر للنازحين</span><span class="en">IDP camp</span></span></div>
+      <div class="pl"><b><span class="ar">الفاشر</span><span class="en">El Fasher</span></b><span><span class="ar">بناء قدرات المجموعات القاعدية والشباب (2021–2023)، ودعم نفسي للأطفال (2024)</span><span class="en">Grassroots and youth capacity building (2021–2023), children's psychosocial support (2024)</span></span></div>
+      <div class="pl"><b><span class="ar">نطاق وحدة الاستجابة</span><span class="en">Response Unit coverage</span></b><span><span class="ar">طويلة، كبكابية، المالحة، دار السلام، الطينة، كرنوي، أم برو</span><span class="en">Tawila, Kabkabiya, Al-Malha, Dar Al-Salam, Al-Tina, Karnoi, Um Baru</span></span></div>
+      <div class="pl"><b><span class="ar">كمبالا، أوغندا</span><span class="en">Kampala, Uganda</span></b><span><span class="ar">مكتب مسجل منذ 2024، ومنصة لبرامج المجتمع المدني والتربية المدنية مع السودانيين في المهجر</span><span class="en">Registered office since 2024, hub for civil society and civic education programmes with the Sudanese diaspora</span></span></div>
+    </div>
+    <h2><span class="ar">الفئات التي نعمل معها</span><span class="en">Groups we work with</span></h2>
+    <ul class="chips" id="groups"></ul>
+  </div></div>
+</section>
+
+<!-- ============ PARTNERS ============ -->
+<section class="page" id="p-partners" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">الشركاء</span><span class="en">Partners</span></h1><p><span class="ar">نعمل بالتنسيق مع شركاء محليين ودوليين.</span><span class="en">BDDO coordinates with local and international partners.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="places" id="partnerList"></div><p style="font-size:14px;color:var(--mute)"><span class="ar">تُذكر كل جهة مع المشروع والسنة اللذين عملنا معها فيهما.</span><span class="en">Each organisation is listed with the project and year we worked together on.</span></p>
+  </div></div>
+</section>
+
+<!-- ============ DONATE ============ -->
+<style>
+.give{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:0;padding:0;list-style:none}
+.give li{padding:20px;border-radius:14px;background:var(--sandp);border-top:5px solid var(--indf)}
+.give b{display:block;font-size:18px;color:var(--ind);margin-bottom:6px}
+.give p{margin:0;font-size:15px}
+.ways{display:grid;gap:16px}
+.way{padding:24px;border-radius:16px;border:2px solid var(--line)}
+.way h3{margin-bottom:8px}
+.way .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.bank{margin:0;display:grid;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-align:left}
+.bank>div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.bank>div:last-child{border-bottom:0}
+.bank>div:nth-child(odd){background:var(--sandp)}
+.bank dt{font-size:14px;color:var(--mute)}
+.bank dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--mute);margin:12px 0 0}
+@media(max-width:480px){.bank>div{grid-template-columns:minmax(0,1fr);gap:0}}
+.btn.donate{background:var(--indf);border-color:var(--indf);color:#fff;font-weight:700;min-height:42px;padding:0 18px}
+@media(max-width:600px){header .btn.donate{display:none}}
+nav.main a.nd{display:none}@media(max-width:600px){nav.main a.nd{display:block;background:var(--indf);color:#fff;font-weight:700}}
+</style>
+<section class="page" id="p-donate" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">تبرّع لدعم عملنا</span><span class="en">Donate to support our work</span></h1><p><span class="ar">تبرعك يصل إلى النازحين والمجتمعات المستضيفة في شمال دارفور، وإلى برامج السلام والتربية المدنية التي يقودها الشباب.</span><span class="en">Your gift reaches displaced and host communities in North Darfur, and the youth-led peace and civic education programmes we run.</span></p></div></div>
+  <div class="band"><div class="wrap">
+    <h2><span class="ar">ما الذي يدعمه تبرعك</span><span class="en">What your gift supports</span></h2>
+    <ul class="give">
+      <li><b><span class="ar">السلال الغذائية</span><span class="en">Food baskets</span></b><p><span class="ar">للأسر النازحة والمستضيفة عبر وحدة الاستجابة السريعة.</span><span class="en">For displaced and host families through our Rapid Response Unit.</span></p></li>
+      <li><b><span class="ar">حقائب الكرامة</span><span class="en">Dignity kits</span></b><p><span class="ar">للنساء والفتيات المتأثرات بالحرب.</span><span class="en">For women and girls affected by the war.</span></p></li>
+      <li><b><span class="ar">الحوارات المجتمعية</span><span class="en">Community dialogues</span></b><p><span class="ar">بين القيادات الأهلية والشباب والنساء لتعزيز التماسك الاجتماعي.</span><span class="en">Among traditional leaders, youth and women to strengthen social cohesion.</span></p></li>
+      <li><b><span class="ar">التربية المدنية</span><span class="en">Civic education</span></b><p><span class="ar">تدريب الشباب على الديمقراطية واللاعنف وحقوق الإنسان.</span><span class="en">Training young people in democracy, nonviolence and human rights.</span></p></li>
+    </ul>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap two">
+    <div class="ways">
+      <h2><span class="ar">طرق التبرع</span><span class="en">How to give</span></h2>
+      <div class="way" id="bankWay">
+        <h3><span class="ar">التحويل البنكي</span><span class="en">Bank transfer</span></h3>
+        <dl class="bank" dir="ltr">
+          <div><dt>Account name</dt><dd>BINAA DEMOCRACY AND DEVELOPMENT COMPANY LIMITED</dd></div>
+          <div><dt>Account number</dt><dd>1044203317595</dd></div>
+          <div><dt>Bank</dt><dd>Equity Bank Uganda</dd></div>
+          <div><dt>Bank address</dt><dd>Plot 34, Kampala Road, P.O. Box 10184, Kampala, Uganda</dd></div>
+          <div><dt>SWIFT code</dt><dd>EQBLUGKA</dd></div>
+          <div><dt>Branch code</dt><dd>1044</dd></div>
+          <div><dt>Currency</dt><dd>USD accepted · credited in UGX</dd></div>
+        </dl>
+        <p class="note"><span class="ar">يمكنك التحويل بالدولار الأمريكي، ويستلمه البنك بالشلن الأوغندي (UGX). بعد التحويل، أرسل لنا إشعار التحويل على البريد.</span><span class="en">You can transfer in US dollars; the bank credits the account in Ugandan shillings (UGX). After transferring, please email us your transfer receipt.</span></p>
+        <div class="btns"><a class="btn solid" href="mailto:info@binaademocracy.org?subject=Donation%20transfer%20%2F%20%D8%A5%D8%B4%D8%B9%D8%A7%D8%B1%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84"><span class="ar">أرسل إشعار التحويل</span><span class="en">Send your transfer receipt</span></a><button class="btn" type="button" id="copyAcc"><span class="ar">نسخ رقم الحساب</span><span class="en">Copy account number</span></button></div></div>
+      </div>
+      <div class="way">
+        <h3><span class="ar">تواصل معنا للتبرع</span><span class="en">Contact us to give</span></h3>
+        <p><span class="ar">للتبرعات العينية أو تخصيص تبرعك لمشروع معين أو الشراكة مع المنظمة، تواصل معنا مباشرة.</span><span class="en">For in-kind gifts, directing your gift to a specific project, or partnering with us, contact us directly.</span></p>
+        <div class="btns">
+          <a class="btn solid" href="mailto:info@binaademocracy.org?subject=Donation%20%2F%20%D8%AA%D8%A8%D8%B1%D8%B9">info@binaademocracy.org</a>
+          <a class="btn" href="tel:+256789719816" dir="ltr">+256 789 719 816</a>
+          <a class="btn" href="tel:+249921137440" dir="ltr">+249 921 137 440</a>
+        </div>
+      </div>
+    </div>
+    <div class="vm">
+      <div><h3><span class="ar">عن المنظمة</span><span class="en">About BDDO</span></h3><p class="ar">منظمة سودانية غير حكومية وغير ربحية يقودها الشباب، مسجلة لدى مفوضية العون الإنساني بولاية شمال دارفور (شهادة رقم 1227) وفي أوغندا.</p><p class="en">A youth-led, non-governmental, not-for-profit Sudanese organization, registered with the Humanitarian Aid Commission in North Darfur (certificate no. 1227) and in Uganda.</p></div>
+      <div><h3><span class="ar">انظر أين يذهب الدعم</span><span class="en">See where support goes</span></h3><p><span class="ar">تعرّف على أنشطة <a href="#response">وحدة الاستجابة السريعة</a> و<a href="#programmes">برامجنا</a> الموثقة بالصور.</span><span class="en">See the documented work of our <a href="#response">Rapid Response Unit</a> and our <a href="#programmes">programmes</a>.</span></p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.ci{display:grid;gap:18px}
+.ci div{display:grid;gap:2px}
+.ci .k{font-size:14px;color:var(--mute)}
+.ci .v{font-size:18px;font-weight:500;overflow-wrap:anywhere}
+form{display:grid;gap:14px;padding:24px;border-radius:14px;background:var(--sandp)}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+#sent{margin:0;font-size:14px;color:var(--mute)}
+</style>
+<section class="page" id="p-contact" hidden>
+  <div class="band ptitle"><div class="wrap"><h1><span class="ar">تواصل معنا</span><span class="en">Contact us</span></h1></div></div>
+  <div class="band"><div class="wrap two">
+    <div class="ci">
+      <div><span class="k"><span class="ar">المواقع</span><span class="en">Locations</span></span><span class="v"><span class="ar">الفاشر، شمال دارفور، السودان<br>Bukoto Street, Plot 73، كمبالا، أوغندا</span><span class="en">El Fasher, North Darfur, Sudan<br>Bukoto Street, Plot 73, Kampala, Uganda</span></span></div>
+      <div><span class="k"><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></span><a class="v" href="mailto:info@binaademocracy.org">info@binaademocracy.org</a></div>
+      <div><span class="k"><span class="ar">بريد بديل</span><span class="en">Alternative email</span></span><a class="v" href="mailto:democracybinaa@gmail.com">democracybinaa@gmail.com</a></div>
+      <div><span class="k"><span class="ar">الموقع الإلكتروني</span><span class="en">Website</span></span><span class="v">binaademocracy.org</span></div>
+      <div><span class="k"><span class="ar">الهاتف – أوغندا</span><span class="en">Telephone – Uganda</span></span><a class="v" href="tel:+256789719816" dir="ltr">+256 789 719 816</a></div>
+      <div><span class="k"><span class="ar">الهاتف – السودان</span><span class="en">Telephone – Sudan</span></span><a class="v" href="tel:+249921137440" dir="ltr">+249 921 137 440</a></div>
+      <div><span class="k"><span class="ar">فيسبوك</span><span class="en">Facebook</span></span><a class="v" href="https://www.facebook.com/BinaaForDemocraticD/" target="_blank" rel="noopener">facebook.com/BinaaForDemocraticD</a></div>
+    </div>
+    <form id="cform">
+      <h3 style="margin:0"><span class="ar">أرسل رسالة</span><span class="en">Send a message</span></h3>
+      <label for="fn"><span><span class="ar">الاسم</span><span class="en">Name</span></span><input id="fn" required></label>
+      <label for="fe"><span><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></span><input id="fe" type="email" required></label>
+      <label for="fm"><span><span class="ar">الرسالة</span><span class="en">Message</span></span><textarea id="fm" required></textarea></label>
+      <button class="btn solid" type="submit" style="justify-self:start"><span class="ar">إرسال</span><span class="en">Send</span></button>
+      <p id="sent" hidden><span class="ar">فُتح تطبيق البريد لديك وفيه رسالتك جاهزة؛ اضغط «إرسال» فيه. إن لم يُفتح، راسلنا مباشرة على info@binaademocracy.org</span><span class="en">Your email app has opened with your message ready; press Send there. If it did not open, write to info@binaademocracy.org</span></p>
+    </form>
+  </div></div>
+</section>
+</main>
+
+<style>
+footer{background:var(--dark);color:#e9ddd4;font-size:15px}
+footer img{height:64px;width:auto;margin-bottom:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h3{color:#fff;font-size:16px}
+footer a{color:#fff;text-decoration:none}footer a:hover{color:#f5891c}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.copy{border-top:3px solid #f16325;margin-top:28px;padding-top:16px;font-size:13px}
+@media(max-width:720px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div><img src="logo.png" alt="BINAA for Democracy and Development"><h3><span class="ar">منظمة بناء للديمقراطية والتنمية</span><span class="en">Binaa for Democracy and Development Organization</span></h3><p class="ar">منظمة سودانية غير حكومية وغير ربحية يقودها الشباب، تعمل من أجل التحول الديمقراطي والسلام والتنمية.</p><p class="en">A youth-led, non-governmental, not-for-profit Sudanese organization working for democratic transformation, peace and development.</p></div>
+    <div><h3><span class="ar">الصفحات</span><span class="en">Pages</span></h3><ul id="fnav"></ul></div>
+    <div><h3><span class="ar">تواصل</span><span class="en">Contact</span></h3><ul><li><a href="mailto:info@binaademocracy.org">info@binaademocracy.org</a></li><li><a href="https://www.facebook.com/BinaaForDemocraticD/" target="_blank" rel="noopener"><span class="ar">صفحتنا على فيسبوك</span><span class="en">Our Facebook page</span></a></li><li dir="ltr">+256 789 719816</li><li><span class="ar">الفاشر | كمبالا</span><span class="en">El-Fasher | Kampala</span></li></ul></div>
+  </div>
+  <div class="wrap copy"><span class="ar">© منظمة بناء للديمقراطية والتنمية</span><span class="en">© Binaa for Democracy and Development Organization</span></div>
+</footer>
+
+<script>
+{
+const root=document.documentElement;
+const FA=[
+ ["التحول الديمقراطي والحكم الرشيد","Democratic transformation and good governance","نشر القيم الديمقراطية والحكم الرشيد والشفافية والمساءلة، وبناء تحالفات ديمقراطية ومجتمع مدني قوي.","Promoting democratic values, good governance, transparency and accountability, and building democratic alliances and a strong civil society."],
+ ["بناء السلام والمصالحة والتماسك الاجتماعي","Peacebuilding, reconciliation and social cohesion","حوارات مجتمعية بين القيادات الأهلية والشباب والنساء، والوساطة المحلية، وبناء الثقة في المناطق المتأثرة بالحرب.","Community dialogues among traditional leaders, youth and women, local mediation and trust-building in war-affected areas."],
+ ["التربية المدنية والمواطنة وحقوق الإنسان","Civic education, citizenship and human rights","برامج التربية المدنية واللاعنف ومناهضة العنصرية ونشر قيم المواطنة وحقوق الإنسان، حضورياً وأونلاين.","Civic education, nonviolence and anti-racism programmes promoting citizenship and human rights, in person and online."],
+ ["تمكين الشباب والنساء وبناء القدرات","Empowering youth and women, building capacity","بناء قدرات الأفراد والمؤسسات والمجموعات القاعدية، وبناء شبكات شبابية تسد الفجوات الاجتماعية والنوعية.","Building the capacity of individuals, institutions and grassroots groups, and youth networks that bridge gender and social gaps."],
+ ["التنمية الريفية والخدمات المجتمعية","Rural development and community services","تعزيز التنمية الريفية والخدمات الأساسية وإعادة بناء ما دمرته الحرب في البنى الاجتماعية.","Advancing rural development and basic services and rebuilding the social structures the war destroyed."],
+ ["الاستجابة الإنسانية والحماية","Humanitarian response and protection","عبر وحدة الطوارئ والاستجابة السريعة: عون عاجل للنازحين والمجتمعات المستضيفة يحفظ الكرامة ويراعي الحماية.","Through our Rapid Response Unit: urgent help for displaced and host communities that protects dignity and safety."]
+];
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const faCard=(f,i)=>`<a class="fa" href="#focus"><span class="n"><span class="ar">${ar(i+1)}</span><span class="en">${i+1}</span></span><h3><span class="ar">${f[0]}</span><span class="en">${f[1]}</span></h3><p><span class="ar">${f[2]}</span><span class="en">${f[3]}</span></p></a>`;
+document.getElementById('faHome').innerHTML=FA.map(faCard).join('');
+document.getElementById('faAll').innerHTML=FA.map(faCard).join('');
+
+const ACTS=[{"id": "grassroots-2021", "date": "2021", "phase": "sd", "mode": "in", "programme": "capacity", "project_ar": "بناء قدرات المجموعات القاعدية", "project_en": "Grassroots capacity building", "title_ar": "ورشة بناء قدرات المجموعات القاعدية", "title_en": "Grassroots capacity building workshop", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "تعزيز القدرات الأساسية لأعضاء المجموعات القاعدية في الفاشر.", "text_en": "Strengthening the core capacities of grassroots group members in El Fasher.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة عديلة", "partner_en": "Adeela Organization", "date_ar": "2021", "date_en": "2021", "images": ["img/grassroots-2021-pf1.jpg"]}, {"id": "nonviolence-khartoum-2021", "date": "2021", "phase": "sd", "mode": "in", "programme": "peace", "project_ar": "بناء قدرات المجموعات القاعدية", "project_en": "Grassroots capacity building", "title_ar": "ورشة اللاعنف والتعايش السلمي والعدالة الانتقالية", "title_en": "Nonviolence, peaceful coexistence and transitional justice workshop", "place_ar": "الخرطوم", "place_en": "Khartoum", "text_ar": "نشر مفاهيم اللاعنف والتعايش السلمي وفهم العدالة الانتقالية لدى المجتمع المحلي والفئات المستهدفة.", "text_en": "Promoting nonviolence, peaceful coexistence and an understanding of transitional justice among local communities.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة عديلة", "partner_en": "Adeela Organization", "date_ar": "2021", "date_en": "2021", "images": ["img/nonviolence-khartoum-2021-pf1.jpg"]}, {"id": "agreements-2021", "date": "2021", "phase": "sd", "mode": "in", "programme": "peace", "project_ar": "بناء قدرات المجموعات القاعدية", "project_en": "Grassroots capacity building", "title_ar": "ورشة السلام وواقع الاتفاقيات في السودان", "title_en": "Workshop: Peace and the reality of agreements in Sudan", "place_ar": "شمال دارفور", "place_en": "North Darfur", "text_ar": "رفع وعي المشاركين بمبادئ السلام وأسباب تعثر الاتفاقيات في السودان.", "text_en": "Raising awareness of the principles of peace and why agreements in Sudan have faltered.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة عديلة", "partner_en": "Adeela Organization", "date_ar": "2021", "date_en": "2021", "images": ["img/agreements-2021-pf1.jpg"]}, {"id": "strategic-2022", "date": "2022", "phase": "sd", "mode": "in", "programme": "capacity", "project_ar": "بناء قدرات المجموعات القاعدية", "project_en": "Grassroots capacity building", "title_ar": "ورشة التخطيط الاستراتيجي", "title_en": "Strategic planning workshop", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "تدريب الشباب والمجموعات القاعدية على التخطيط الاستراتيجي وصياغة الرؤى وخطط العمل.", "text_en": "Training youth and grassroots groups in strategic planning, vision and action plans.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة عديلة", "partner_en": "Adeela Organization", "date_ar": "2022", "date_en": "2022", "images": ["img/strategic-2022-pf1.jpg"]}, {"id": "rwg-2022", "date": "2022", "phase": "sd", "mode": "in", "programme": "peace", "project_ar": "الفريق الإقليمي لدارفور", "project_en": "Darfur Regional Working Group", "title_ar": "لقاء الفريق الإقليمي لدارفور (3 أيام)", "title_en": "Three-day meeting of the Darfur Regional Working Group", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "نقاش دور المجتمع المدني في تعزيز السلام في دارفور.", "text_en": "Discussing civil society's role in promoting peace across Darfur.", "attendance_ar": "ممثلو المجتمع المدني من ولايات دارفور الخمس", "attendance_en": "Civil society representatives from all five Darfur states", "partner_ar": "", "partner_en": "", "date_ar": "2022", "date_en": "2022", "images": ["img/rwg-2022-pf1.jpg"]}, {"id": "peace-day-2022", "programme": "peace", "title_ar": "اليوم الدولي للسلام: السلام وواقع الاتفاقيات في السودان", "title_en": "International Day of Peace: Peace and the Reality of Agreements in Sudan", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "date": "2022-09-22", "date_ar": "22 سبتمبر 2022", "date_en": "22 September 2022", "attendance_ar": "فعالية مفتوحة للجمهور", "attendance_en": "Open public event", "partner_ar": "المعمل المدني – الفاشر", "partner_en": "Civic Lab – El Fasher", "text_ar": "بمناسبة اليوم الدولي للسلام، نظّمت منظمة بناء للديمقراطية والتنمية بالشراكة مع المعمل المدني بالفاشر جلسة نقاش بعنوان «السلام وواقع الاتفاقيات في السودان». تناول المتحدثون أ. مالك علي ود. محمد عبدالرحمن كيفية بناء السلام وتنزيله على أرض الواقع، وأثار الحضور نقاشاً مهماً حول الموضوع.", "text_en": "To mark the International Day of Peace, BDDO and the Civic Lab in El Fasher held a discussion session on \"Peace and the Reality of Agreements in Sudan\". Speakers Malik Ali and Dr. Mohamed Abdelrahman addressed how peace can be built and put into practice on the ground, followed by an engaged discussion with participants.", "images": ["img/peace-day-2022-1.jpg", "img/peace-day-2022-2.jpg", "img/peace-day-2022-3.jpg"], "project_ar": "المناسبات الدولية", "project_en": "International days", "phase": "sd", "mode": "in"}, {"id": "governance-2023", "date": "2023", "phase": "sd", "mode": "in", "programme": "capacity", "project_ar": "بناء قدرات الشباب", "project_en": "Youth capacity building", "title_ar": "ورشة الحكم الرشيد للشباب", "title_en": "Good governance workshop for youth", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "تعريف الشباب بمفاهيم وممارسات الحكم الرشيد والإدارة المؤسسية.", "text_en": "Introducing youth to good governance concepts and institutional management.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "2023", "date_en": "2023", "images": ["img/governance-2023-pf1.jpg", "img/governance-2023-pf2.jpg"]}, {"id": "dcsp-2023", "date": "2023-11", "phase": "sd", "mode": "in", "programme": "capacity", "project_ar": "التشبيك", "project_en": "Networking", "title_ar": "المشاركة في تدشين منصة المجتمع المدني بدارفور", "title_en": "Founding participation in the Darfur Civil Society Platform", "place_ar": "دارفور", "place_en": "Darfur", "text_ar": "منصة تجمع منظمات ومبادرات الإقليم لتعزيز السلام والعدالة وصوت المجتمع المدني.", "text_en": "A platform bringing together Darfur's organisations and initiatives to strengthen peace, justice and civil society's voice.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "20 نوفمبر 2023", "date_en": "20 November 2023", "images": []}, {"id": "csd-forum-2024", "date": "2024-03-01", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "مشروع المجتمع المدني وثقافة الديمقراطية", "project_en": "Civil Society and Democratic Culture Project", "title_ar": "منتدى «المجتمع المدني والحرب: الفرص والتحديات»", "title_en": "Forum: Civil society and war – opportunities and challenges", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "أول أنشطة المشروع: نقاش فهم المجتمع المدني للحرب في السودان وكيف يسهم في إنهائها.", "text_en": "The project's first activity: how civil society understands the war in Sudan and can help end it.", "attendance_ar": "", "attendance_en": "", "partner_ar": "FES · بالتعاون مع Development Hub", "partner_en": "FES · with Development Hub", "date_ar": "1 مارس 2024", "date_en": "1 March 2024", "images": ["img/csd-forum-2024-pf1.jpg", "img/csd-forum-2024-pf2.jpg", "img/csd-forum-2024-pf3.jpg", "img/csd-forum-2024-pf4.jpg"]}, {"id": "csd-nv-democracy-2024", "date": "2024-03-04", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "مشروع المجتمع المدني وثقافة الديمقراطية", "project_en": "Civil Society and Democratic Culture Project", "title_ar": "جلسة «أثر منهجية اللاعنف على الديمقراطية»", "title_en": "Session: The impact of nonviolence methodology on democracy", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "تطبيقات اللاعنف وبدائله والعلاقة بين اللاعنف والديمقراطية.", "text_en": "Applications of nonviolence, nonviolent alternatives and the link between nonviolence and democracy.", "attendance_ar": "", "attendance_en": "", "partner_ar": "FES · بالتعاون مع Development Hub", "partner_en": "FES · with Development Hub", "date_ar": "4 مارس 2024", "date_en": "4 March 2024", "images": ["img/csd-nv-democracy-2024-pf1.jpg", "img/csd-nv-democracy-2024-pf2.jpg"]}, {"id": "womens-day-2024", "date": "2024-03-08", "phase": "ug", "mode": "in", "programme": "peace", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "اليوم الدولي للمرأة: النساء صانعات السلام", "title_en": "International Women's Day: women as peacebuilders", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "جلسة نقاش رئيسية وبازار ومعرض عن رائدات الحركة النسوية، وعرض مسرحي وفقرات موسيقية.", "text_en": "A main discussion, a bazaar and exhibition on women leaders, theatre and music.", "attendance_ar": "", "attendance_en": "", "partner_ar": "Development Hub · منظمة الأمل للدعم النفسي", "partner_en": "Development Hub · Hope Organization for Psychosocial Support", "date_ar": "8 مارس 2024", "date_en": "8 March 2024", "images": ["img/womens-day-2024-pf1.jpg", "img/womens-day-2024-pf2.jpg", "img/womens-day-2024-pf3.jpg"]}, {"id": "nv-method-2024", "date": "2024-03-31", "phase": "ug", "mode": "in", "programme": "peace", "project_ar": "مشروع المجتمع المدني وثقافة الديمقراطية", "project_en": "Civil Society and Democratic Culture Project", "title_ar": "ورشة منهجية اللاعنف", "title_en": "Nonviolence methodology workshop", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "مفاهيم اللاعنف وأنواعه ومبادئه واستراتيجياته، مع عرض «مسرح المقهورين» وشهادات للمشاركين.", "text_en": "Nonviolence concepts, types, principles and strategies, with a Theatre of the Oppressed performance and certificates.", "attendance_ar": "15 مشاركاً (8 نساء و7 رجال)", "attendance_en": "15 participants (8 women, 7 men)", "partner_ar": "مؤسسة فريدريش إيبرت (FES)", "partner_en": "Friedrich Ebert Stiftung (FES)", "date_ar": "31 مارس – 1 أبريل 2024", "date_en": "31 March – 1 April 2024", "images": ["img/nv-method-2024-pf1.jpg", "img/nv-method-2024-pf2.jpg", "img/nv-method-2024-pf3.jpg"]}, {"id": "nv-change-2024", "date": "2024-05-09", "phase": "ug", "mode": "in", "programme": "peace", "project_ar": "مشروع المجتمع المدني وثقافة الديمقراطية", "project_en": "Civil Society and Democratic Culture Project", "title_ar": "ورشة اللاعنف والتغيير الاجتماعي", "title_en": "Nonviolence and social change workshop", "place_ar": "المنظمة الأفريقية للحقوق والتنمية، كمبالا", "place_en": "African Organization for Rights and Development, Kampala", "text_ar": "تعهّد المشاركون بتطبيق مبادئ اللاعنف، وشكّلوا فرقاً صغيرة لتنفيذ مشروعات محلية للتغيير الاجتماعي.", "text_en": "Participants pledged to apply nonviolence and formed small teams for local social-change projects.", "attendance_ar": "16 مشاركاً من مناطق سودانية مختلفة", "attendance_en": "16 participants from across Sudan", "partner_ar": "مؤسسة فريدريش إيبرت (FES)", "partner_en": "Friedrich Ebert Stiftung (FES)", "date_ar": "9–11 مايو 2024", "date_en": "9–11 May 2024", "images": ["img/nv-change-2024-pf1.jpg", "img/nv-change-2024-pf2.jpg", "img/nv-change-2024-pf3.jpg", "img/nv-change-2024-1.jpg"]}, {"id": "avp-2024", "date": "2024-06-26", "phase": "ug", "mode": "in", "programme": "peace", "project_ar": "مشروع المجتمع المدني وثقافة الديمقراطية", "project_en": "Civil Society and Democratic Culture Project", "title_ar": "ورشة مشروع بدائل العنف (AVP)", "title_en": "Alternatives to Violence Project (AVP) workshop", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "ورشة في الحل اللاعنفي للنزاعات، اختُتمت بالتقييم وتوزيع الشهادات.", "text_en": "Training in nonviolent conflict resolution, closing with evaluations and certificates.", "attendance_ar": "30 شاباً وشابة", "attendance_en": "30 young women and men", "partner_ar": "مؤسسة فريدريش إيبرت (FES)", "partner_en": "Friedrich Ebert Stiftung (FES)", "date_ar": "26–28 يونيو 2024", "date_en": "26–28 June 2024", "images": ["img/avp-2024-1.jpg", "img/avp-2024-2.jpg", "img/avp-2024-3.jpg"]}, {"id": "children-fasher-2024", "date": "2024-04-23", "phase": "nd", "mode": "in", "programme": "humanitarian", "project_ar": "مشروع الدعم النفسي والاجتماعي للأطفال في الفاشر", "project_en": "Psychosocial support for children in El Fasher", "title_ar": "فعالية ترفيهية للأطفال للتخفيف من آثار الحرب", "title_en": "Recreational event to ease the psychological impact of war on children", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "ضمن مشروع الدعم النفسي والاجتماعي.", "text_en": "Part of the Psychosocial Support Project.", "attendance_ar": "", "attendance_en": "", "partner_ar": "مركز مانيش الثقافي", "partner_en": "Manish Cultural Center", "date_ar": "23–24 أبريل 2024", "date_en": "23–24 April 2024", "images": []}, {"id": "diaspora-2024", "date": "2024", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "تمكين جهود السودانيين في المهجر", "project_en": "Empowering Sudanese Diaspora Efforts", "title_ar": "ثماني جلسات مع الشباب والنساء حول قضايا ما بعد الحرب", "title_en": "Eight sessions with youth and women on post-war issues", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "جلسات نقاش كتب وحوارات لتعزيز دور السودانيين في المهجر في دعم السلام وآليات ما بعد الحرب.", "text_en": "Book discussions and dialogues strengthening the diaspora's role in peace and post-war pathways.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة دارفور للتنمية والموارد البشرية · بدعم DT Global/USAID", "partner_en": "Darfur Organization for Development and Human Resources · supported by DT Global/USAID", "date_ar": "2024–2025", "date_en": "2024–2025", "images": ["img/diaspora-2024-pf1.jpg", "img/diaspora-2024-pf2.jpg", "img/diaspora-2024-pf3.jpg", "img/diaspora-2024-pf4.jpg", "img/diaspora-2024-pf5.jpg", "img/diaspora-2024-pf6.jpg"]}, {"id": "revolution24-2024", "date": "2024-08", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "مئوية ثورة 1924", "title_en": "Centenary of the 1924 Revolution", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "ندوتا «ثورة 24 والفكر السوداني الحديث» و«ثورة 24 وأزمة البناء الوطني»، وعرض مسرحية «ثورة 24، نضال شعب» وندوة «تمظهرات التنوع في المسرحية».", "text_en": "Seminars on the revolution and modern Sudanese thought and on the nation-building crisis, the play \"Revolution 24\" and a seminar on its portrayal of diversity.", "attendance_ar": "", "attendance_en": "", "partner_ar": "مشروع الفكر الديمقراطي · Development Hub", "partner_en": "Democratic Thought Project · Development Hub", "date_ar": "أغسطس 2024", "date_en": "August 2024", "images": ["img/revolution24-2024-pf1.jpg"]}, {"id": "democracy-day-2024", "date": "2024-09-15", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "اليوم الدولي للديمقراطية: «الديمقراطية في سودان ما بعد الحرب»", "title_en": "International Day of Democracy: \"Democracy in post-war Sudan\"", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "نقاش العلاقة بين الديمقراطية والعدالة والتنمية، وتوصيات لتعزيز الديمقراطية بعد الحرب.", "text_en": "On democracy, justice and development, with recommendations for the post-war period.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "سبتمبر 2024", "date_en": "September 2024", "images": ["img/democracy-day-2024-pf1.jpg", "img/democracy-day-2024-pf2.jpg"]}, {"id": "responsibility-forum-2024", "date": "2024", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "منتدى «المسؤولية مدخلاً للتفكير في سودان ما بعد الحرب»", "title_en": "Forum: Responsibility as an approach to thinking about post-war Sudan", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "منتدى فكري مفتوح.", "text_en": "An open discussion forum.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "2024", "date_en": "2024", "images": []}, {"id": "media-war-online", "date": "2024", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "منتدى «الإعلام والحرب في السودان»", "title_en": "Online forum: Media and war in Sudan", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "دور الإعلام في تعزيز السلام، وأثر الإعلام المرتبط بالنزاع، والتمييز بين الحقائق والشائعات. عبر Google Meet وفيسبوك.", "text_en": "Media's role in peace, conflict-related media and facts vs. rumours. Via Google Meet and Facebook.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "2024", "date_en": "2024", "images": ["img/media-war-online-pf1.jpg", "img/media-war-online-pf2.jpg"]}, {"id": "racism-online", "date": "2024", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "منتدى «الحرب والتمييز العنصري»", "title_en": "Online forum: War and racial discrimination", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "العلاقة بين الحرب وخطاب التمييز، ودوافعه وأثره على النسيج الاجتماعي، وبناء خطاب بديل.", "text_en": "The link between war and discriminatory rhetoric, its drivers and impact, and building an alternative discourse.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "2024", "date_en": "2024", "images": ["img/racism-online-pf1.jpg", "img/racism-online-pf2.jpg"]}, {"id": "english-online", "date": "2024", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "دورة التواصل باللغة الإنجليزية", "title_en": "English communication course", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "بدأها مكتب التثقيف المدني، وتوقفت مؤقتاً بسبب انقطاع الإنترنت في السودان.", "text_en": "Run by the Civic Education Office; paused due to internet outages in Sudan.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "2024", "date_en": "2024", "images": ["img/english-online-pf1.jpg"]}, {"id": "climate-2025", "date": "2025-02", "phase": "ug", "mode": "on", "programme": "capacity", "project_ar": "التنمية المستدامة والمناخ", "project_en": "Sustainable development and climate", "title_ar": "برنامج تدريبي في التنمية المستدامة والعمل المناخي", "title_en": "Training programme on sustainable development and climate action", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "ضمن «حملة مناخ مستدام».", "text_en": "Part of the Sustainable Climate campaign.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "فبراير 2025", "date_en": "February 2025", "images": []}, {"id": "civic-ed-1", "date": "2025-03", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "البرنامج التدريبي الأول في التربية المدنية", "title_en": "First civic education training programme", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "8 أيام تدريب مكثف، 4 ساعات يومياً.", "text_en": "8 intensive training days, 4 hours a day.", "attendance_ar": "30 مشاركاً من داخل السودان وكمبالا ونيروبي وأديس أبابا وتشاد وجنوب السودان ومصر وليبيا", "attendance_en": "30 participants from Sudan, Kampala, Nairobi, Addis Ababa, Chad, South Sudan, Egypt and Libya", "partner_ar": "", "partner_en": "", "date_ar": "مارس 2025", "date_en": "March 2025", "images": ["img/civic-ed-1-pf1.jpg"]}, {"id": "civic-ed-2", "date": "2025", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "البرنامج التدريبي الثاني في التربية المدنية", "title_en": "Second civic education training programme", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "8 أيام تدريب مكثف، 4 ساعات يومياً.", "text_en": "8 intensive training days, 4 hours a day.", "attendance_ar": "30 مشاركاً من محلية الجدالسيد بشرق دارفور: لجان المصالحة والإدارات الأهلية وغرف الطوارئ ومجموعات النساء والشباب", "attendance_en": "30 participants from Al-Jadalsid locality, East Darfur: reconciliation committees, native administrations, emergency rooms, women and youth groups", "partner_ar": "", "partner_en": "", "date_ar": "2025", "date_en": "2025", "images": ["img/civic-ed-2-pf1.jpg"]}, {"id": "civic-ed-3", "date": "2025", "phase": "ug", "mode": "on", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "البرنامج التدريبي الثالث في التربية المدنية", "title_en": "Third civic education training programme", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "دورة إلكترونية لناشطي المجتمع المدني.", "text_en": "An online course for civil society activists.", "attendance_ar": "30 مشاركاً من مجتمع وعي في كمبالا وناشطين", "attendance_en": "30 participants from Waei Community, Kampala, and activists", "partner_ar": "", "partner_en": "", "date_ar": "2025", "date_en": "2025", "images": ["img/civic-ed-3-pf1.jpg", "img/civic-ed-3-pf2.jpg"]}, {"id": "novel-2025", "date": "2025-04", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "فعاليات ومنتديات", "project_en": "Events and forums", "title_ar": "تدشين رواية «تطفّل المدينة» للكاتب أبو القاسم الطاهر", "title_en": "Launch of the novel \"Tatafful Al-Madina\" by Abu Al-Qasim Al-Taher", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "منتدى حول العنف الرمزي في السودان.", "text_en": "A forum on symbolic violence in Sudan.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "أبريل 2025", "date_en": "April 2025", "images": ["img/novel-2025-pf1.jpg"]}, {"id": "opinion-dialogues-2025", "date": "2025-08", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "سلسلة حوارات الرأي: 6 حوارات حول قضايا ما بعد الحرب", "title_en": "Opinion dialogue series: six dialogues on post-war issues", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "حوارات حضورية مع بث مباشر على فيسبوك، منها «كيف تؤثر ممارسة النخب للسلطة على ترسيخ بنية الهيمنة».", "text_en": "In-person dialogues streamed on Facebook, including one on how elites' exercise of power entrenches domination.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "أغسطس – نوفمبر 2025", "date_en": "August – November 2025", "images": ["img/opinion-dialogues-2025-pf1.jpg", "img/opinion-dialogues-2025-pf2.jpg"]}, {"id": "reconciliation-2025", "date": "2025-11-16", "phase": "ug", "mode": "in", "programme": "civic", "project_ar": "مصاطب المعرفة", "project_en": "Masateb Al-Ma'arefa (Knowledge Benches)", "title_ar": "الحوارية الخامسة: «التصالح السياسي والاجتماعي في السودان»", "title_en": "Fifth dialogue: \"Political and social reconciliation in Sudan\"", "place_ar": "كمبالا، أوغندا", "place_en": "Kampala, Uganda", "text_ar": "ضمن سلسلة حوارات الرأي، مع تسجيل كامل منشور على صفحة المنظمة.", "text_en": "Part of the opinion dialogue series; the full recording is on our Facebook page.", "attendance_ar": "", "attendance_en": "", "partner_ar": "Development Hub", "partner_en": "Development Hub", "date_ar": "16 نوفمبر 2025", "date_en": "16 November 2025", "images": []}, {"id": "volunteers-2025", "date": "2025-04", "phase": "ug", "mode": "on", "programme": "capacity", "project_ar": "برنامج التطوع", "project_en": "Volunteer programme", "title_ar": "برنامج المتطوعين", "title_en": "Volunteer programme", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "استقطاب منسقي برامج (منهن منسقة للشابات) ومصممين وصناع محتوى، وانضم العشرات من المتطوعين خلال 2025.", "text_en": "Recruiting programme coordinators (including one for young women), designers and content producers; dozens of volunteers joined in 2025.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "أبريل – مايو 2025", "date_en": "April – May 2025", "images": []}, {"id": "dofdahr-2025", "date": "2025-12", "phase": "ug", "mode": "in", "programme": "capacity", "project_ar": "التطوير المؤسسي", "project_en": "Institutional development", "title_ar": "تدريب التخطيط الاستراتيجي والتطوير المؤسسي", "title_en": "Strategic planning and institutional development training", "place_ar": "كمبالا وجينجا، أوغندا", "place_en": "Kampala and Jinja, Uganda", "text_ar": "مراجعة حصاد 2025 وبناء خطة استراتيجية مستدامة.", "text_en": "Reviewing 2025 and building a sustainable strategic plan.", "attendance_ar": "", "attendance_en": "", "partner_ar": "منظمة دارفور للتنمية والموارد البشرية (DOFDAHR)", "partner_en": "DOFDAHR", "date_ar": "ديسمبر 2025 – يناير 2026", "date_en": "December 2025 – January 2026", "images": []}, {"id": "pdi-2026", "date": "2026-08", "phase": "ug", "mode": "on", "programme": "peace", "project_ar": "مبادرة الحوار التشاركي (PDI)", "project_en": "Participatory Dialogue Initiative (PDI)", "title_ar": "حوار رقمي مفتوح حول أولويات السلام", "title_en": "Open online dialogue on peace priorities", "place_ar": "أونلاين", "place_en": "Online", "text_ar": "مساحة رقمية على منصة Polis يتبادل فيها السودانيون الآراء ويكتشفون نقاط الاتفاق والاختلاف.", "text_en": "A Polis-based space where Sudanese people share views and discover agreement and difference.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "أغسطس 2026", "date_en": "August 2026", "images": []}, {"id": "fasher-campaign-2025", "date": "2025-04", "phase": "nd", "mode": "on", "programme": "humanitarian", "project_ar": "حملة «الفاشر... بين الحياة والموت»", "project_en": "\"El Fasher: Between Life and Death\" campaign", "title_ar": "حملة «الفاشر… بين الحياة والموت»", "title_en": "Campaign: \"El Fasher… between life and death\"", "place_ar": "الفاشر، شمال دارفور", "place_en": "El Fasher, North Darfur", "text_ar": "حملة مناصرة لحماية المدنيين في الفاشر ومخيم زمزم ونداء عاجل لوكالات الأمم المتحدة الإنسانية.", "text_en": "Advocacy for civilians in El Fasher and Zamzam camp, with an urgent appeal to UN humanitarian agencies.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "أبريل 2025", "date_en": "April 2025", "images": []}, {"id": "kassab-2025", "programme": "peace", "title_ar": "حوارات مجتمعية لتعزيز التماسك الاجتماعي والتعايش السلمي في معسكر كساب", "title_en": "Community dialogues for social cohesion and peaceful coexistence in Kassab IDP camp", "place_ar": "معسكر كساب للنازحين، محلية كتم، شمال دارفور", "place_en": "Kassab IDP camp, Kutum locality, North Darfur", "date": "2025-08-20", "date_ar": "20 أغسطس – 10 سبتمبر 2025", "date_en": "20 August – 10 September 2025", "attendance_ar": "60 مشاركاً (24 امرأة و36 رجلاً)", "attendance_en": "60 participants (24 women, 36 men)", "partner_ar": "بدعم من منظمة العون الشعبي النرويجي (NPA) وتمويل من GIZ", "partner_en": "Supported by Norwegian People's Aid (NPA), funded by GIZ", "text_ar": "ثلاث جلسات جمعت القيادات التقليدية والنساء والشباب: الأولى (20–21 أغسطس) عن دور القيادات الأهلية في بناء الثقة والتماسك الاجتماعي وآليات مثل الجودية والراكوبة، والثانية (1–2 سبتمبر) عن التحديات المشتركة بين النساء والشباب في ظل النزاع والنزوح، والثالثة (10 سبتمبر) للتقييم والتعلم وصياغة توصيات المناصرة. وأطلق المشاركون بعدها مبادرة مجتمعية خاصة بهم باسم «مشروع كتم للتماسك الاجتماعي».", "text_en": "Three sessions brought together traditional leaders, women and youth: the first (20–21 August) on the role of traditional leaders in building trust and social cohesion, drawing on mechanisms such as Judiya and Rakuba; the second (1–2 September) on challenges shared by women and youth amid conflict and displacement; and the third (10 September) for evaluation, learning and advocacy recommendations. Participants then launched their own community initiative, the Kutum Social Cohesion Project.", "images": ["img/kassab-2025-1.jpg", "img/kassab-2025-2.jpg", "img/kassab-2025-3.jpg"], "project_ar": "مشروع التماسك الاجتماعي – معسكر كساب", "project_en": "Social Cohesion Project – Kassab camp", "phase": "nd", "mode": "in"}, {"id": "ru-2025", "date": "2025-11", "phase": "nd", "mode": "in", "programme": "humanitarian", "project_ar": "وحدة الاستجابة", "project_en": "Response Unit", "title_ar": "إطلاق وحدة الطوارئ والاستجابة السريعة", "title_en": "Launch of the Emergency and Rapid Response Unit", "place_ar": "شمال دارفور", "place_en": "North Darfur", "text_ar": "الذراع الميداني للعمل الإنساني: عون عاجل للنساء والفتيات والأطفال وكبار السن والأشخاص ذوي الإعاقة. نطاقها: كورما وطويلة وكبكابية والمالحة ودار السلام والطينة وكرنوي وأم برو.", "text_en": "Our humanitarian field arm, serving women, girls, children, older persons and persons with disabilities across Korma, Tawila, Kabkabiya, Al-Malha, Dar Al-Salam, Al-Tina, Karnoi and Um Baru.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "نوفمبر 2025", "date_en": "November 2025", "images": [], "unit": "ru"}, {"id": "16days-2025", "date": "2025-11", "phase": "nd", "mode": "on", "programme": "humanitarian", "project_ar": "حماية النساء والفتيات", "project_en": "Protecting women and girls", "title_ar": "حملة الـ16 يوماً لمناهضة العنف ضد المرأة", "title_en": "16 Days of Activism against gender-based violence", "place_ar": "شمال دارفور", "place_en": "North Darfur", "text_ar": "بالتنسيق مع وحدة المرأة الآمنة ومجلس غرف طوارئ شمال دارفور.", "text_en": "With the Safe Women's Unit and LCC-ND.", "attendance_ar": "", "attendance_en": "", "partner_ar": "", "partner_en": "", "date_ar": "نوفمبر 2025", "date_en": "November 2025", "images": []}, {"id": "kutum-2026", "programme": "peace", "title_ar": "تعزيز التماسك الاجتماعي وبناء السلام المجتمعي في مدينة كتم", "title_en": "Strengthening social cohesion and community peacebuilding in Kutum", "place_ar": "مدينة كتم، شمال دارفور", "place_en": "Kutum town, North Darfur", "date": "2026-02-01", "date_ar": "5–18 فبراير 2026", "date_en": "5–18 February 2026", "attendance_ar": "70 مشاركاً (30 امرأة و40 رجلاً، بينهم 3 من ذوي الإعاقة)", "attendance_en": "70 participants (30 women, 40 men, including 3 persons with disabilities)", "partner_ar": "منحة التضامن – منظمة العون الشعبي النرويجي (NPA)", "partner_en": "Solidarity Grant – Norwegian People's Aid (NPA)", "text_ar": "متابعة لحوارات كساب في ظل توترات بمناطق مجاورة مثل أم برو وكرنوي: حوار مجتمعي (10–11 فبراير، 25 مشاركاً)، وتدريب على الحوار والوساطة (15–16 فبراير، 25 مشاركاً)، وجلسة تقييم وتعلم (18 فبراير، 20 مشاركاً). ووصف ملك منطقة كتم اللقاءات بأنها خطوة مهمة نحو إعادة بناء الثقة بين المجموعات المختلفة.", "text_en": "A follow-up to the Kassab dialogues amid tensions in nearby Um Baru and Karnoi: a community dialogue (10–11 Feb, 25 participants), dialogue and mediation training (15–16 Feb, 25) and a learning session (18 Feb, 20). The King of Kutum described the meetings as an important step towards rebuilding trust between groups.", "images": ["img/kutum-2026-1.jpg", "img/kutum-2026-2.jpg", "img/kutum-2026-3.jpg"], "project_ar": "مشروع تعزيز التماسك الاجتماعي وبناء السلام – كتم", "project_en": "Social Cohesion & Peacebuilding Project – Kutum", "phase": "nd", "mode": "in"}, {"id": "alhayat-2026", "programme": "humanitarian", "title_ar": "مشروع الحياة: حقيبة صحية وسلة غذائية", "title_en": "Al-Hayat Project: Hygiene Kits and Food Baskets", "place_ar": "وحدة كيلا العيون، محلية كورما، شمال دارفور", "place_en": "Kila Al-Oyoun unit, Korma locality, North Darfur", "date": "2026-04-01", "date_ar": "أبريل 2026", "date_en": "April 2026", "attendance_ar": "حوالي 150 أسرة (سلال غذائية) و50 امرأة وفتاة (حقائب صحية)", "attendance_en": "About 150 households (food baskets) and 50 women and girls (hygiene kits)", "partner_ar": "بدعم من منظمة العون الشعبي النرويجي (NPA)", "partner_en": "Supported by Norwegian People's Aid (NPA)", "text_ar": "مشروع مستقل قدّم سلالاً غذائية لحوالي 150 أسرة، وحقائب صحية لـ50 امرأة وفتاة، من الأسر النازحة والمستضيفة في وحدة كيلا العيون.", "text_en": "A stand-alone project that provided food baskets to about 150 households and hygiene kits to 50 women and girls from displaced and host families in Kila Al-Oyoun unit.", "images": ["img/alhayat-2026-1.jpg", "img/alhayat-2026-2.jpg", "img/alhayat-2026-3.jpg"], "project_ar": "مشروع الحياة", "project_en": "Al-Hayat Project", "phase": "nd", "mode": "in"}, {"id": "korma-food-2026", "programme": "humanitarian", "title_ar": "توزيع السلال الغذائية للنازحين والمجتمع المستضيف", "title_en": "Food basket distribution for displaced and host communities", "place_ar": "محلية كورما، شمال دارفور", "place_en": "Korma locality, North Darfur", "date": "2026-05-01", "date_ar": "مايو 2026", "date_en": "May 2026", "attendance_ar": "250 أسرة، حوالي 1000 فرد", "attendance_en": "250 households, about 1,000 people", "partner_ar": "الجولة الأولى – برنامج دعم مجموعات المساعدة المتبادلة (MAGs)، شمال دارفور", "partner_en": "Round 1 – Mutual Aid Groups programme (MAGs), North Darfur", "text_ar": "استجابة لتدفق النازحين من الفاشر وارتفاع أسعار الغذاء، وزّعت وحدة الاستجابة سلالاً غذائية أساسية على 250 أسرة من النازحين والمجتمع المستضيف في محلية كورما.", "text_en": "Responding to arrivals from El Fasher and soaring food prices, the Response Unit distributed basic food baskets to 250 displaced and host households in Korma.", "images": ["img/korma-food-2026-1.jpg", "img/korma-food-2026-2.jpg", "img/korma-food-2026-3.jpg"], "project_ar": "وحدة الطوارئ والاستجابة السريعة", "project_en": "Emergency & Rapid Response Unit", "phase": "nd", "mode": "in", "unit": "ru"}, {"id": "korma-kits-2026", "programme": "humanitarian", "title_ar": "توزيع الحقائب الصحية (حقائب الكرامة) للنساء والفتيات", "title_en": "Hygiene and dignity kits for women and girls", "place_ar": "محلية كورما، شمال دارفور", "place_en": "Korma locality, North Darfur", "date": "2026-09-01", "date_ar": "14–19 سبتمبر 2026", "date_en": "14–19 September 2026", "attendance_ar": "200 امرأة وفتاة (125 امرأة و75 فتاة)، منهن 25 من ذوات الإعاقة", "attendance_en": "200 women and girls (125 women, 75 girls), including 25 with disabilities", "partner_ar": "الجولة الثانية – برنامج دعم مجموعات المساعدة المتبادلة، شمال دارفور (MAGs-ND)", "partner_en": "Round 2 – Mutual Aid Groups programme, North Darfur (MAGs-ND)", "text_ar": "حقائب كرامة تضم فوطاً صحية وملابس داخلية وصابون استحمام وغسيل وفرشاة ومعجون أسنان، لتحسين النظافة الشخصية وصون كرامة النساء والفتيات النازحات. حددت النساء أنفسهن الأكثر احتياجاً، ووزعتها متطوعات المنظمة.", "text_en": "Dignity kits with sanitary pads, underwear, bathing and laundry soap, toothbrush and toothpaste, improving hygiene and dignity for displaced women and girls. Women themselves identified those most in need, and BDDO's women volunteers distributed the kits.", "images": ["img/korma-kits-2026-3.jpg", "img/korma-kits-2026-1.jpg", "img/korma-kits-2026-5.jpg"], "project_ar": "وحدة الطوارئ والاستجابة السريعة", "project_en": "Emergency & Rapid Response Unit", "phase": "nd", "mode": "in", "unit": "ru"}];
+const TYPES=[["humanitarian", "الاستجابة الإنسانية والحماية", "Humanitarian response and protection"], ["peace", "بناء السلام والتماسك الاجتماعي", "Peacebuilding and social cohesion"], ["civic", "التربية المدنية والديمقراطية", "Civic education and democracy"], ["capacity", "بناء القدرات والتشبيك", "Capacity building and networking"]];
+const PHASES=[["nd", "شمال دارفور: الحوار المجتمعي والتماسك الاجتماعي (2024–2026)", "North Darfur: community dialogue and social cohesion (2024–2026)", "حوارات مجتمعية مع القيادات الأهلية والنساء والشباب في كتم ومعسكر كساب، ومشروع الحياة في كيلا العيون، وحملة «الفاشر... بين الحياة والموت»، والدعم النفسي والاجتماعي للأطفال في الفاشر. أنشطة الإغاثة المباشرة تجدها في صفحة وحدة الاستجابة السريعة.", "Community dialogues with traditional leaders, women and youth in Kutum and Kassab camp, the Al-Hayat Project in Kila Al-Oyoun, the “El Fasher: Between Life and Death” campaign, and psychosocial support for children in El Fasher. Direct relief work is on the Rapid Response Unit page."], ["ug", "كمبالا والمهجر: حضورياً وأونلاين (2024–2026)", "Kampala and the diaspora: in person and online (2024–2026)", "بعد الحرب واصلنا العمل من كمبالا مع السودانيين في المهجر وفي الداخل: ورش ومنتديات حضورية، وبرامج تدريب وحوارات أونلاين.", "After the war began we continued from Kampala with Sudanese people abroad and at home: in-person workshops and forums, and online training and dialogues."], ["sd", "السودان: الفاشر والخرطوم (2021–2023)", "Sudan: El Fasher and Khartoum (2021–2023)", "بدايات المنظمة: بناء قدرات المجموعات القاعدية والشباب، وورش السلام واللاعنف والحكم الرشيد.", "Our beginnings: building the capacity of grassroots groups and youth, and workshops on peace, nonviolence and good governance."]];
+const PARTNERS=[["منظمة العون الشعبي النرويجي (NPA)", "Norwegian People's Aid (NPA)", "حوارات معسكر كساب 2025 (بتمويل من GIZ) · التماسك الاجتماعي في كتم 2026 · مشروع الحياة 2026", "Kassab dialogues 2025 (funded by GIZ) · Kutum social cohesion 2026 · Al-Hayat Project 2026"], ["GIZ", "GIZ", "تمويل حوارات معسكر كساب عبر NPA، 2025", "Funding for the Kassab dialogues through NPA, 2025"], ["برنامج مجموعات المساعدة المتبادلة (MAGs)، شمال دارفور", "Mutual Aid Groups programme (MAGs), North Darfur", "السلال الغذائية (مايو 2026) وحقائب الكرامة (سبتمبر 2026)، كورما", "Food baskets (May 2026) and dignity kits (Sept 2026), Korma"], ["مؤسسة فريدريش إيبرت (FES)", "Friedrich Ebert Stiftung (FES)", "مشروع المجتمع المدني وثقافة الديمقراطية، كمبالا 2024", "Civil Society and Democratic Culture Project, Kampala 2024"], ["DT Global – USAID", "DT Global – USAID", "تمكين جهود السودانيين في المهجر، 2024 (عبر منظمة دارفور للتنمية)", "Empowering Sudanese diaspora efforts, 2024 (through DOFDAHR)"], ["منظمة دارفور للتنمية والموارد البشرية (DOFDAHR)", "DOFDAHR", "مشروع المهجر 2024 · التخطيط الاستراتيجي 2025–2026", "Diaspora project 2024 · strategic planning 2025–2026"], ["منظمة عديلة", "Adeela Organization", "بناء قدرات المجموعات القاعدية، 2021–2022", "Grassroots capacity building, 2021–2022"], ["Development Hub", "Development Hub", "منتديات كمبالا 2024 · مئوية ثورة 24 · الحوارية الخامسة 2025", "Kampala forums 2024 · 1924 centenary · fifth dialogue 2025"], ["مشروع الفكر الديمقراطي", "Democratic Thought Project", "مئوية ثورة 1924، 2024", "1924 Revolution centenary, 2024"], ["المعمل المدني – الفاشر", "Civic Lab – El Fasher", "اليوم الدولي للسلام، 2022", "International Day of Peace, 2022"], ["مركز مانيش الثقافي", "Manish Cultural Center", "فعالية الأطفال في الفاشر، 2024", "Children's event in El Fasher, 2024"], ["منصة المجتمع المدني بدارفور · مجلس غرف طوارئ شمال دارفور (LCC-ND) · الفريق الإقليمي لدارفور", "Darfur Civil Society Platform · LCC-ND · Darfur Regional Working Group", "شبكات تنسيق نحن أعضاء فيها", "Coordination networks we belong to"], ["شركاء محليون آخرون", "Other local partners", "مجلة الحداثة · شباب من أجل التغيير الاجتماعي · Rakibat Al-Salam · القراءة من أجل التغيير · منظمة يد السلام · مركز الحوار المستدام · المنظمة الطوعية للسلام والتنمية · مبادرة التماسك الاجتماعي – كتم · وحدة المرأة الآمنة · تنسيقية القوى الشبابية السودانية", "Al-Hadatha Magazine · Youth for Social Change · Rakibat Al-Salam · Reading for Change · Hand Peace Organization · Sustainable Dialogue Center · Voluntary Organization for Peace and Development · Social Cohesion Initiative – Kutum · Safe Women's Unit · Sudanese Youth Forces Coordination"]];
+const bi=(a,e)=>`<span class="ar">${a}</span><span class="en">${e}</span>`;
+const MODE={in:['حضوري','In person'],on:['أونلاين','Online']};
+const TN=Object.fromEntries(TYPES.map(t=>[t[0],[t[1],t[2]]]));
+ACTS.sort((a,b)=>b.date.localeCompare(a.date));
+const card=x=>`<button class="card" data-id="${x.id}" data-t="${x.programme}" data-m="${x.mode}"><div class="im"><img src="${x.images[0]}" alt="" loading="lazy">${x.images.length>1?`<span class="n">${bi(x.images.length+" صور",x.images.length+" photos")}</span>`:''}</div><div class="bd"><span class="tag">${bi(x.project_ar,x.project_en)}</span><h3>${bi(x.title_ar,x.title_en)}</h3><div class="meta"><span>📍 ${bi(x.place_ar,x.place_en)}</span><span>📅 ${bi(x.date_ar,x.date_en)}</span></div>${x.attendance_ar?`<span class="fig">${bi(x.attendance_ar,x.attendance_en)}</span>`:''}</div></button>`;
+const row=x=>`<li data-t="${x.programme}" data-m="${x.mode}"><time>${bi(x.date_ar,x.date_en)}</time><div><h3>${bi(x.title_ar,x.title_en)}</h3><p>${bi(x.text_ar,x.text_en)}${x.attendance_ar?` <b>${bi(x.attendance_ar,x.attendance_en)}</b>`:''}</p><div class="chips2"><span class="${x.mode}">${bi(...MODE[x.mode])}</span><span>📍 ${bi(x.place_ar,x.place_en)}</span><span>${bi(...TN[x.programme])}</span><span>${bi(x.project_ar,x.project_en)}</span>${x.partner_ar?`<span>🤝 ${bi(x.partner_ar,x.partner_en)}</span>`:''}</div></div></li>`;
+document.getElementById('latest').innerHTML=ACTS.filter(x=>x.images.length&&x.unit!=='ru').slice(0,3).map(card).join('');
+const progs=document.getElementById('progs');
+progs.innerHTML=PHASES.map(ph=>{const a=ACTS.filter(x=>x.phase===ph[0]&&x.unit!=='ru');const ph1=a.filter(x=>x.images.length),ph2=a.filter(x=>!x.images.length);
+return `<section class="phase" data-ph="${ph[0]}"><h2>${bi(ph[1],ph[2])}</h2><p>${bi(ph[3],ph[4])}</p>${ph1.length?`<div class="cards">${ph1.map(card).join('')}</div>`:''}${ph2.length?`<ul class="rows">${ph2.map(row).join('')}</ul>`:''}</section>`}).join('')+`<p class="empty" id="noRes" hidden>${bi('لا توجد أنشطة بهذا التصنيف.','No activities match this filter.')}</p>`;
+const fl=document.getElementById('filters');
+fl.innerHTML=`<div class="fl-row" data-k="t"><span>${bi('البرنامج','Programme')}</span><button data-f="all" aria-pressed="true">${bi('الكل','All')}</button>${TYPES.map(t=>`<button data-f="${t[0]}" aria-pressed="false">${bi(t[1],t[2])}</button>`).join('')}</div><div class="fl-row" data-k="m"><span>${bi('طريقة التنفيذ','Format')}</span><button data-f="all" aria-pressed="true">${bi('الكل','All')}</button><button data-f="in" aria-pressed="false">${bi('حضوري','In person')}</button><button data-f="on" aria-pressed="false">${bi('أونلاين','Online')}</button></div>`;
+const F={t:'all',m:'all'};
+const applyF=()=>{let any=0;progs.querySelectorAll('.phase').forEach(ph=>{let n=0;ph.querySelectorAll('[data-t]').forEach(el=>{const ok=(F.t==='all'||el.dataset.t===F.t)&&(F.m==='all'||el.dataset.m===F.m);el.hidden=!ok;if(ok)n++});ph.querySelectorAll('.cards,.rows').forEach(g=>g.hidden=![...g.children].some(c=>!c.hidden));ph.hidden=!n;any+=n});document.getElementById('noRes').hidden=!!any};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=b.closest('.fl-row');F[r.dataset.k]=b.dataset.f;r.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));applyF()});
+const dlg=document.getElementById('dlg'),gal=document.getElementById('dGal');
+const openAct=id=>{const x=ACTS.find(a=>a.id===id);if(!x)return;gal.innerHTML=x.images.map(i=>`<img src="${i}" alt="">`).join('');gal.hidden=!x.images.length;document.getElementById('dPrev').hidden=document.getElementById('dNext').hidden=x.images.length<2;
+document.getElementById('dBody').innerHTML=`<span class="tag">${bi(x.project_ar,x.project_en)}</span><h2>${bi(x.title_ar,x.title_en)}</h2><div class="meta"><span>📍 ${bi(x.place_ar,x.place_en)}</span><span>📅 ${bi(x.date_ar,x.date_en)}</span>${x.partner_ar?`<span>🤝 ${bi(x.partner_ar,x.partner_en)}</span>`:''}</div>${x.attendance_ar?`<span class="fig">👥 ${bi(x.attendance_ar,x.attendance_en)}</span>`:''}<p>${bi(x.text_ar,x.text_en)}</p>`;
+try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}gal.scrollLeft=0};
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openAct(c.dataset.id)});
+const step=d=>{const dir=root.dir==='rtl'?-1:1;gal.scrollBy({left:d*dir*gal.clientWidth,behavior:'smooth'})};
+document.getElementById('dNext').addEventListener('click',()=>step(1));
+document.getElementById('dPrev').addEventListener('click',()=>step(-1));
+document.getElementById('dClose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(root.dir==='rtl'?-1:1);if(e.key==='ArrowLeft')step(root.dir==='rtl'?1:-1)});
+{const ru=ACTS.filter(x=>x.unit==='ru');document.getElementById('ruActs').innerHTML=`<div class="cards">${ru.filter(x=>x.images.length).map(card).join('')}</div>${ru.some(x=>!x.images.length)?`<ul class="rows">${ru.filter(x=>!x.images.length).map(row).join('')}</ul>`:''}`;document.getElementById('ruHome').innerHTML=ru.filter(x=>x.images.length).slice(0,3).map(card).join('');}
+document.getElementById('copyAcc').addEventListener('click',e=>{const b=e.currentTarget;const done=()=>{const o=b.innerHTML;b.innerHTML=bi('تم النسخ ✓','Copied ✓');setTimeout(()=>b.innerHTML=o,1800)};try{navigator.clipboard.writeText('1044203317595').then(done,()=>{})}catch(x){}});
+document.getElementById('partnerList').innerHTML=PARTNERS.map(p=>`<div class="pl"><b>${bi(p[0],p[1])}</b><span>${bi(p[2],p[3])}</span></div>`).join('');
+const LIVE=root.classList.contains('live');
+const PAGES=['home','about','focus','programmes','response','areas','partners','contact','donate'];
+const nav=document.getElementById('nav');
+document.getElementById('fnav').innerHTML=[...nav.querySelectorAll('a')].filter(a=>!(LIVE&&a.classList.contains('draft'))).map(a=>`<li><a href="${a.getAttribute('href')}">${a.innerHTML}</a></li>`).join('');
+const show=()=>{
+  const h=location.hash.slice(1);const cur=PAGES.includes(h)?h:'home';
+  PAGES.forEach(p=>{document.getElementById('p-'+p).hidden=p!==cur});
+  nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+cur)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  nav.classList.remove('open');window.scrollTo(0,0);
+};
+window.addEventListener('hashchange',show);
+
+const setLang=l=>{root.dataset.l=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('bddo-l',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('bddo-l')}catch(e){}
+if(saved==='en')setLang('en');
+document.getElementById('langBtn').addEventListener('click',()=>setLang(root.dataset.l==='ar'?'en':'ar'));
+const mb=document.getElementById('menuBtn');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value,em=document.getElementById('fe').value,m=document.getElementById('fm').value;const sub=encodeURIComponent((root.dataset.l==='ar'?'رسالة من الموقع: ':'Website message: ')+n);const body=encodeURIComponent(m+'\n\n'+n+' <'+em+'>');try{window.location.href='mailto:info@binaademocracy.org?subject='+sub+'&body='+body}catch(x){}document.getElementById('sent').hidden=false});
+
+/* hero photo slideshow from activities */
+const HERO=[['kutum-2026',1],['kassab-2025',0],['avp-2024',0],['peace-day-2022',0],['korma-food-2026',0]].map(([id,i])=>{const x=ACTS.find(a=>a.id===id);return {src:x.images[i],x}});
+const hp=document.getElementById('heroPics'),hc=document.getElementById('heroCap');
+HERO.forEach((h,i)=>{const im=document.createElement('img');im.src=h.src;im.alt='';if(!i)im.className='on';hp.insertBefore(im,hc)});
+let hi=0;const setCap=()=>{const x=HERO[hi].x;hc.innerHTML=bi(x.title_ar+' · '+x.date_ar,x.title_en+' · '+x.date_en)};setCap();
+hp.addEventListener('click',()=>openAct(HERO[hi].x.id));hp.style.cursor='pointer';
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{const ims=hp.querySelectorAll('img');ims[hi].classList.remove('on');hi=(hi+1)%ims.length;ims[hi].classList.add('on');setCap()},5000);
+show();
+}
+</script>
+</body>
+</html>

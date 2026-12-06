@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/binazluk/public_html/
+    - /bin/cp index.html logo.png mark.png $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}img
+    - /bin/cp -R img/. ${DEPLOYPATH}img/
